@@ -1,0 +1,17 @@
+# Local secrets & credentials (never track or upload)
+secrets.json
+
+# Python virtual environment & bytecode cache
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated local datasets, trained weights, student mappings, and attendance logs
+datasets/
+students.json
+attendance.xlsx
+Trainer.yml
+
+# Temporary Office lock files & scratch scripts
+~$*
+hello.py
